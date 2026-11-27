@@ -7,7 +7,7 @@
 	"sourceUrl": "https://plugins.grayjay.app/Twitch/TwitchConfig.json",
 	"repositoryUrl": "https://gitlab.futo.org/videostreaming/plugins/twitch",
 	"scriptUrl": "./TwitchScript.js",
-	"version": 38,
+	"version": 39,
 	"iconUrl": "./twitch.png",
 	"id": "c0f315f9-0992-4508-a061-f2738724c331",
 	"scriptSignature": "",
@@ -113,6 +113,9 @@
 		}
 	],
 	"changelog": {
+		"39": [
+			"Fix: Search no longer fails when Twitch cannot load the top clip of a channel in the results;"
+		],
 		"38": [
 			"Fix: Channel and subscription feeds no longer fail when Twitch's clips request errors, and channel clips keep loading page after page;",
 			"Fix: Channel feeds stop at the end instead of requesting empty pages when a channel hides its clips from discovery;",
